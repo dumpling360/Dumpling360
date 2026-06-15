@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FujiNovel - Tempat Baca Novel BL Estetik</title>
+    <style>
+        /* Gaya Tampilan Website (CSS) */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fcf6f5;
+            color: #4a3e3d;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #ffb7b2;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        header h1 { margin: 0; font-size: 2.5rem; font-family: 'Georgia', serif; }
+        header p { margin: 5px 0 0 0; font-style: italic; }
+        
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .novel-card {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            border-left: 5px solid #ffb7b2;
+        }
+        .chapter-list {
+            margin-top: 1rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            gap: 10px;
+        }
+        .btn-chapter {
+            display: block;
+            text-align: center;
+            padding: 10px;
+            background-color: #e8f0fe;
+            color: #1a73e8;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .btn-chapter:hover { background-color: #d2e3fc; }
+        
+        /* Tombol Khusus VIP */
+        .btn-vip {
+            background-color: #ffe5ec;
+            color: #ff477e;
+            border: 1px dashed #ff477e;
+        }
+        .btn-vip:hover {
+            background-color: #ffb7b2;
+            color: white;
+            cursor: pointer;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌸 FujiNovel 🌸</h1>
+        <p>Kumpulan Kisah Romansa & Fantasi Terbaik</p>
+    </header>
+
+    <div class="container">
+        <!-- Kotak Novel 1 -->
+        <div class="novel-card">
+            <h2>Judul Novelmu Di Sini (Contoh: Ikatan Tinta Emas)</h2>
+            <p><strong>Genre:</strong> Romance, Historical, Fantasy, BL</p>
+            <p><strong>Sinopsis:</strong> Tulis sinopsis ceritamu yang paling bikin penasaran di sini, Beb! Kisah tentang takdir, perjuangan, dan cinta yang melintasi waktu...</p>
+            
+            <h3>Daftar Bab:</h3>
+            <div class="chapter-list">
+                <!-- Bab Gratis -->
+                <a href="#" class="btn-chapter" onclick="bacaBab(1)">Bab 01</a>
+                <a href="#" class="btn-chapter" onclick="bacaBab(2)">Bab 02</a>
+                <a href="#" class="btn-chapter" onclick="bacaBab(3)">Bab 03</a>
+                
+                <!-- Bab VIP (Dikunci) -->
+                <div class="btn-chapter btn-vip" onclick="aksesVIP(4)">Bab 04 👑</div>
+                <div class="btn-chapter btn-vip" onclick="aksesVIP(5)">Bab 05 👑</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 FujiNovel. Dibuat dengan penuh cinta.</p>
+    </footer>
+
+    <!-- Sistem Logika VIP (JavaScript) -->
+    <script>
+        function bacaBab(nomor) {
+            alert("Membuka Bab " + nomor + "... Selamat membaca, Beb!");
+            // Nanti di sini bisa diarahkan ke halaman isi ceritanya
+        }
+
+        function aksesVIP(nomor) {
+            alert("🔒 Ups! Bab " + nomor + " khusus untuk LIST VIP. Silakan hubungi admin atau login untuk membaca kelanjutannya ya!");
+        }
+    </script>
+
+</body>
+  </html>
